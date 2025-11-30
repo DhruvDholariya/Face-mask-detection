@@ -1,7 +1,7 @@
 """
 PROJECT 2: FACE MASK DETECTION USING MACHINE LEARNING
 Author: ML Projects Collection
-Date: 2025
+
 
 AIM:
 To develop a machine learning model capable of detecting whether a person 
